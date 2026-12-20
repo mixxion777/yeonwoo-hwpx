@@ -1,6 +1,6 @@
 # 연우야 변환해줘
 
-[Windows 64비트용 실행 파일 다운로드](https://github.com/mixxion777/yeonwoo-hwpx/releases/latest/download/Yeonwoo.exe)
+[Windows 64비트용 실행 파일 다운로드](https://github.com/mixxion777/yeonwoo-hwpx/raw/refs/heads/main/Yeonwoo.exe)
 
 한글 설치 없이 HWPX를 HWP로 변환합니다. 문서는 PC에서 처리합니다.
 
